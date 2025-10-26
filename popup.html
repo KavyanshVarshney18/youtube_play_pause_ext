@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Auto-Pause Settings</title>
+  <style>
+    body { font-family: sans-serif; width: 200px; padding: 10px; }
+    .toggle { display: flex; align-items: center; justify-content: space-between; }
+    button { 
+      width: 100%; 
+      padding: 8px; 
+      margin-top: 10px; 
+      cursor: pointer; 
+    }
+  </style>
+</head>
+<body>
+  <div class="toggle">
+    <strong>Enable Auto-Pause</strong>
+    <label class="switch">
+      <input type="checkbox" id="enableToggle">
+    </label>
+  </div>
+
+  <hr>
+
+  <button id="refreshButton">Refresh Page</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
