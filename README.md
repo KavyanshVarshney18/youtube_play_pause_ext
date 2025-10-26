@@ -1,5 +1,3 @@
-Here is a great README.md file for your GitHub repository. Just copy the text below and paste it into a new file named README.md in your project folder.
-
 YouTube Auto-Pause Extension
 A simple browser extension that automatically pauses a YouTube video when you switch to another tab and resumes playing when you return.
 
